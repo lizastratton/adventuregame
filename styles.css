@@ -1,0 +1,64 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: clamp(1rem, 6vw, 4rem) 1rem;
+  background: #e0e9e5;
+  color: #23342d;
+  font: 1.075rem/1.65 system-ui, sans-serif;
+}
+
+.game {
+  max-width: 39rem;
+  margin-inline: auto;
+  padding: clamp(1.25rem, 5vw, 2.75rem);
+  background: #faf9f4;
+  border: 1px solid #9aafa3;
+  border-top: 0.45rem solid #305747;
+  border-radius: 0.75rem;
+}
+
+h1, h2 {
+  line-height: 1.15;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font: bold clamp(2rem, 7vw, 3.25rem)/1.05 Georgia, serif;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+#story-text {
+  margin: 0.65rem 0 1.4rem;
+}
+
+#choices {
+  display: grid;
+  gap: 0.65rem;
+}
+
+button {
+  padding: 0.65rem 0.9rem;
+  border: 1px solid #305747;
+  border-radius: 0.35rem;
+  background: #305747;
+  color: #fff;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #203e32;
+}
+
+:focus-visible {
+  outline: 3px solid #915421;
+  outline-offset: 3px;
+}
